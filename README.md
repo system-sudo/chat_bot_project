@@ -43,6 +43,7 @@ MovieBot is an interactive Streamlit-based chatbot that recommends movies based 
 ### Clone the repo:
    ```bash
    git clone https://github.com/system-sudo/chat_bot_project.git
+   cd chat_bot_project
    ```
 Before running the application, you need to configure your environment variables.
 

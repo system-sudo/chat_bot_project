@@ -1,12 +1,3 @@
-clone
-.env
-Install uv on your Linux (Ubuntu VM)
-create venv - root@ip-10-0-12-69:~/chat_bot_project# uv venv .venv
-source .venv/bin/activate
- uv add -r requirements.txt 
- uv sync
- streamlit run app.py --server.headless true
-
 # MovieBot 🎬
 MovieBot is an interactive Streamlit-based chatbot that recommends movies based on a user's favorite actor and actress. It utilizes Azure OpenAI for smart, context-aware movie recommendations and integrates Langfuse for LLM observability, tracking inputs, outputs, and user session interactions.
 
